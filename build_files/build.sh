@@ -33,3 +33,4 @@ sudo dnf install -y noctalia-greeter
 #### Example for enabling a System Unit File
 
 systemctl enable podman.socket
+systemctl enable greetd
